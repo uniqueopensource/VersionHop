@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Plan an Immich or Nextcloud upgrade on your device. Check compatibility, review backup steps and export your personal checklist.">
+  <title>VersionHop · Upgrade planner by UniqueOSS</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23111111'/%3E%3Cpath d='M8 27Q19 1 28 13M20 27L30 13' stroke='white' fill='none' stroke-width='3.5'/%3E%3Ccircle cx='9' cy='27' r='3.4' fill='white'/%3E%3Ccircle cx='29' cy='13' r='4' fill='white'/%3E%3C/svg%3E">
+  <style>/* STYLE */</style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap topline">
+      <div class="wordmark"><svg viewBox="0 0 40 40" width="37" height="37" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#ffffff"/><path d="M9 27C10 14 20 5 30 13M19 27L30 13" stroke="#111111" fill="none" stroke-width="3.5" stroke-linecap="round"/><circle cx="9" cy="27" r="4" fill="#111111"/><circle cx="30" cy="13" r="4" fill="#111111"/></svg>VersionHop</div>
+      <nav aria-label="Workspace">
+        <button id="plannerTab" aria-current="page"><i data-i="layout"></i>Planner</button>
+        <button id="savedTab"><i data-i="bookmark"></i>Saved plans<span id="count"></span></button>
+      </nav>
+      <div class="tools">
+        <button id="guides"><i data-i="book"></i>Guides</button><span class="separator"></span>
+        <button class="iconbtn" id="theme" aria-label="Toggle color theme"></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="planner" aria-label="Upgrade planner">
+      <div class="heading">
+        <div><h1>Upgrade <em>planner</em></h1><p>Choose your setup to get a personalized upgrade checklist.</p></div>
+        <div class="actions">
+          <button class="button muted" id="save"><i data-i="bookmark"></i>Save plan</button>
+          <div class="menuholder">
+            <button class="button strong" id="export" aria-controls="menu" aria-expanded="false"><i data-i="download"></i>Export<i data-i="down"></i></button>
+            <div id="menu" hidden>
+              <button id="copy"><i data-i="copy"></i>Copy checklist</button>
+              <button id="download"><i data-i="file"></i>Download Markdown</button>
+              <button id="json"><i data-i="braces"></i>Download JSON</button>
+              <button id="print"><i data-i="print"></i>Print or save PDF</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="layout">
+        <aside>
+          <div class="paper configure">
+            <div class="bar"><h2><i data-i="sliders"></i>Your setup</h2><button id="reset" class="quiet"><i data-i="reset"></i>Reset</button></div>
+            <div class="inputs">
+              <div class="inputTitle"><span id="appLabel">Application</span><span id="example">Example</span></div>
+              <div class="apps" role="group" aria-labelledby="appLabel">
+                <button data-app="immich"><svg aria-hidden="true" viewBox="0 0 36 36"><g transform="translate(18 18)"><path d="M0-1C-11-10-4-20 3-16C8-13 6-6 0-1" fill="#f14950"/><path d="M1 0C5-14 17-11 17-4C17 2 10 4 1 0" fill="#ffb400"/><path d="M1 1C14 1 17 12 10 15C5 18 0 12 1 1" fill="#48b657"/><path d="M0 1C4 13-7 20-12 14C-17 8-10 3 0 1" fill="#2578ee"/><path d="M-1 0C-13 7-21-2-16-9C-12-14-4-10-1 0" fill="#8752de"/></g></svg>Immich</button>
+                <button data-app="nextcloud"><svg aria-hidden="true" viewBox="0 0 38 26" fill="none" stroke="#008acc" stroke-width="3.7"><circle cx="19" cy="13" r="8"/><circle cx="5.8" cy="13" r="3.8"/><circle cx="32.2" cy="13" r="3.8"/></svg>Nextcloud</button>
+              </div>
+              <div id="fields"></div>
+              <button class="quiet mobileOnly" id="jump">View checklist</button>
+            </div>
+          </div>
+          <div class="local"><i data-i="shield"></i><span>Your setup stays on this device. VersionHop never connects to your server.</span></div>
+        </aside>
+        <div id="results">
+          <section class="route" aria-labelledby="routeTitle">
+            <svg aria-hidden="true" class="terrain" viewBox="0 0 740 198" preserveAspectRatio="none"><g id="waves"></g></svg>
+            <div class="routeTop"><h2 id="routeTitle"><i data-i="route"></i>Upgrade path</h2><span id="status" role="status"></span></div>
+            <div id="path"></div>
+          </section>
+          <section class="paper checklist" aria-labelledby="tasksTitle">
+            <div class="listTop">
+              <div class="bar"><h2 id="tasksTitle">Checklist</h2><button id="expand" class="quiet"></button></div>
+              <div class="progress"><progress id="meter" value="0" max="8" aria-label="Reviewed steps"></progress><span id="reviewed"></span></div>
+            </div>
+            <div id="steps"></div>
+          </section>
+          <div class="local dates"><i data-i="info"></i><span id="note"></span></div>
+        </div>
+      </div>
+    </section>
+    <section id="saved" hidden>
+      <div class="heading"><div><h1>Saved plans</h1><p>Plans are stored in this browser. Export a copy to keep it elsewhere.</p></div>
+        <div class="actions"><button id="import" class="button muted"><i data-i="upload"></i>Import JSON</button><button class="button strong" id="new"><i data-i="plus"></i>New plan</button></div>
+      </div>
+      <div id="collection"></div>
+    </section>
+    <footer><div>VersionHop <span id="version"></span><span class="dot">·</span> <a href="https://uniqueoss.com/" target="_blank" rel="noopener noreferrer">UniqueOSS</a></div>
+      <div><button id="about">About &amp; license</button><a id="offline" href="./index.html" download="VersionHop.html" hidden>Download offline</a><a href="https://github.com/uniqueopensource/VersionHop" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
+    <div id="printout"></div>
+  </main>
+  <input hidden type="file" id="importFile" accept=".json,application/json">
+  <dialog id="dialog" aria-labelledby="dialogTitle">
+    <div class="bar"><h2 id="dialogTitle"></h2><button type="button" id="close" aria-label="Close" class="iconbtn"><i data-i="close"></i></button></div>
+    <div id="dialogBody"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>This offline planner needs JavaScript to build your checklist.</noscript>
+  <script>/* ENGINE */</script>
+  <script>/* VIEW */</script>
+</body>
+</html>

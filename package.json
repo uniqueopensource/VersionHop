@@ -1,0 +1,24 @@
+{
+  "name": "versionhop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline upgrade planning for Immich and Nextcloud",
+  "license": "MIT",
+  "author": "UniqueOSS",
+  "main": "src/engine.js",
+  "bin": {
+    "versionhop": "bin/versionhop.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node tools/build.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "example": "node bin/versionhop.cjs --example immich"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/uniqueopensource/VersionHop.git"
+  }
+}
