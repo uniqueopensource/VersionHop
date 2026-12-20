@@ -1,8 +1,14 @@
 # VersionHop
 
-Plan an Immich or Nextcloud upgrade on your own computer. Choose your installation, versions and backup status to see what needs attention, which releases to visit and what to verify afterward.
+**Plan an Immich or Nextcloud upgrade on your own computer.** Find the releases to visit, see which settings need attention and export a checklist with links to the official guides.
 
-**[Download the offline planner](https://github.com/uniqueopensource/VersionHop/raw/refs/heads/main/dist/index.html)** and open it in a browser. You can also open `dist/index.html` from the source archive. This file includes the code, fonts and rule summaries for each checklist item. Following external reference links requires internet access. No installation, account, API key or running server is needed to use the planner.
+[Download the offline planner](https://github.com/uniqueopensource/VersionHop/raw/refs/heads/main/dist/index.html) · [Watch the 34-second demo](docs/VersionHop.mp4) · [Read the captions](docs/VersionHop.vtt) · [Review the rules](RULES.md)
+
+[![VersionHop demo showing an Immich v3 to v4 upgrade with two blockers, an incomplete photo backup and a v2 phone.](docs/VersionHop.jpg)](docs/VersionHop.mp4)
+
+## Open VersionHop
+
+Download the HTML file and open it in a modern browser. If you downloaded the source archive, open `dist/index.html`. The file includes the code, fonts and rule summaries. Only the external references need an internet connection. You can use the planner without an installation, account, API key or running server.
 
 ## Try it
 
@@ -32,7 +38,7 @@ Use Node.js 20 or later. No package installation is necessary.
 
 ```sh
 node tools/build.cjs
-node --test tests/planner.test.cjs
+npm test
 node bin/versionhop.cjs --example immich
 node bin/versionhop.cjs --json --example nextcloud > plan.json
 node bin/versionhop.cjs plan.json > checklist.md

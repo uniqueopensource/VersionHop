@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+See what needs attention before a server upgrade.
+
+00:00:04.000 --> 00:00:09.000
+The Immich example has a database backup and a v2 phone. Two blockers appear.
+
+00:00:09.000 --> 00:00:13.500
+After the photos and videos are backed up, update the example. One blocker remains.
+
+00:00:13.500 --> 00:00:18.500
+Once the oldest client is on v3, the last blocker clears. Review the remaining checks.
+
+00:00:18.500 --> 00:00:23.500
+Going from Nextcloud 32 to 35 includes 33 and 34. PHP 8.2 needs attention before 35.
+
+00:00:23.500 --> 00:00:28.500
+Changing the example to PHP 8.3 clears the PHP warning. Two other blockers remain.
+
+00:00:28.500 --> 00:00:33.500
+Export Markdown, JSON or a printable checklist. VersionHop makes no changes to your server.
