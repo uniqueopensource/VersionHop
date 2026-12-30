@@ -1,5 +1,7 @@
 # VersionHop
 
+[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/uniqueopensource/VersionHop#run-with-docker)
+
 **Plan an Immich or Nextcloud upgrade on your own computer.** Find the releases to visit, see which settings need attention and export a checklist with links to the official guides.
 
 [Download the offline planner](https://github.com/uniqueopensource/VersionHop/raw/refs/heads/main/dist/index.html) · [Watch the 34-second demo](docs/VersionHop.mp4) · [Read the captions](docs/VersionHop.vtt) · [Review the rules](RULES.md)
@@ -20,6 +22,16 @@ Download the HTML file and open it in a modern browser. If you downloaded the so
 Use **Save plan** to keep the setup and reviewed steps in the current browser. Save again after making changes. Use **Export** to copy Markdown, download Markdown or JSON, or print a checklist. Choose **Saved plans** and **Import JSON** on another device to reopen a JSON export. Imports use the current rules and discard old checkmarks when the review date changes.
 
 Browser storage can be restricted in private windows and may differ across file locations. Export JSON for a durable copy. A plan name belongs to the local browser only. The JSON includes the setup and task identifiers. Inspect it before sharing.
+
+## Run with Docker
+
+Print the example Immich checklist without Node.js:
+
+```sh
+docker run --rm $(docker build -q https://github.com/uniqueopensource/VersionHop.git)
+```
+
+The first run builds the image from this repository, so it takes a little longer. Add `--example nextcloud` for the other example.
 
 ## Coverage
 
