@@ -1,6 +1,6 @@
 # VersionHop
 
-[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/uniqueopensource/VersionHop#run-with-docker)
+[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/versionhop?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/versionhop)
 
 **Plan an Immich or Nextcloud upgrade on your own computer.** Find the releases to visit, see which settings need attention and export a checklist with links to the official guides.
 
@@ -28,10 +28,10 @@ Browser storage can be restricted in private windows and may differ across file 
 Print the example Immich checklist without Node.js:
 
 ```sh
-docker run --rm $(docker build -q https://github.com/uniqueopensource/VersionHop.git)
+docker run --rm uniqueoss/versionhop
 ```
 
-The first run builds the image from this repository, so it takes a little longer. Add `--example nextcloud` for the other example.
+Add `--example nextcloud` for the other example.
 
 ## Coverage
 
