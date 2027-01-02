@@ -1,10 +1,38 @@
-# VersionHop
+<div align="center">
 
-[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/versionhop?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/versionhop)
+<h1>VersionHop</h1>
 
-**Plan an Immich or Nextcloud upgrade on your own computer.** Find the releases to visit, see which settings need attention and export a checklist with links to the official guides.
+**Plan an Immich or Nextcloud upgrade on your own computer.**
+
+Find the releases to visit, see which settings need attention and export a checklist.
 
 [Download the offline planner](https://github.com/uniqueopensource/VersionHop/raw/refs/heads/main/dist/index.html) · [Watch the 34-second demo](docs/VersionHop.mp4) · [Read the captions](docs/VersionHop.vtt) · [Review the rules](RULES.md)
+
+[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/versionhop?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/versionhop)
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/VersionHop?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/VersionHop/stargazers)
+[![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
+
+</div>
+
+One command downloads the planner and opens it in your browser. Nothing to install.
+
+**Windows (PowerShell)**
+
+```powershell
+irm https://raw.githubusercontent.com/uniqueopensource/VersionHop/main/dist/index.html -OutFile VersionHop.html; ii VersionHop.html
+```
+
+**macOS (Terminal)**
+
+```sh
+curl -fsSLo VersionHop.html https://raw.githubusercontent.com/uniqueopensource/VersionHop/main/dist/index.html && open VersionHop.html
+```
+
+**Linux (Terminal)**
+
+```sh
+curl -fsSLo VersionHop.html https://raw.githubusercontent.com/uniqueopensource/VersionHop/main/dist/index.html && xdg-open VersionHop.html
+```
 
 [![VersionHop demo showing an Immich v3 to v4 upgrade with two blockers, an incomplete photo backup and a v2 phone.](docs/VersionHop.jpg)](docs/VersionHop.mp4)
 
