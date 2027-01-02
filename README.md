@@ -9,7 +9,6 @@ Find the releases to visit, see which settings need attention and export a check
 [Download the offline planner](https://github.com/uniqueopensource/VersionHop/raw/refs/heads/main/dist/index.html) · [Watch the 34-second demo](docs/VersionHop.mp4) · [Read the captions](docs/VersionHop.vtt) · [Review the rules](RULES.md)
 
 [![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/versionhop?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/versionhop)
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/VersionHop?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/VersionHop/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
 
 </div>
