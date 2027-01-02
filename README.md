@@ -101,9 +101,10 @@ Read [the rule notes](RULES.md). Include the official source, starting version, 
 VersionHop is an independent [UniqueOSS](https://uniqueoss.com/) project under the [MIT license](LICENSE). The bundled Inter typeface is provided under the [SIL Open Font License](assets/InterLicense.txt). Immich and Nextcloud names identify compatible applications. Their projects do not sponsor or endorse this tool.
 
 <!-- CONTRIBUTORS:START -->
-<h2>Contributors <a href="https://github.com/uniqueopensource/VersionHop/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/VersionHop/main/.github/contributors/count.svg" alt="2" height="20" align="top"/></a></h2>
+<h2>Contributors <a href="https://github.com/uniqueopensource/VersionHop/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/VersionHop/main/.github/contributors/count.svg" alt="3" height="20" align="top"/></a></h2>
 <p>
   <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/VersionHop/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+  <a href="https://github.com/claude" title="claude"><img src="https://raw.githubusercontent.com/uniqueopensource/VersionHop/main/.github/contributors/claude.svg" width="40" height="40" alt="claude"/></a>
   <a href="https://github.com/durgeshmatam" title="durgeshmatam"><img src="https://raw.githubusercontent.com/uniqueopensource/VersionHop/main/.github/contributors/durgeshmatam.svg" width="40" height="40" alt="durgeshmatam"/></a>
 </p>
 <!-- CONTRIBUTORS:END -->
